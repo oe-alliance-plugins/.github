@@ -72,6 +72,8 @@ def generate_markdown(repos):
     sorted_repos = sorted(repo_data, key=lambda x: x['name'].lower())
 
     lines = [
+        f"[Open pull requests](https://github.com/search?q=org%3A{ORG}+is%3Apr+is%3Aopen&type=pullrequests)",
+        "",
         "| Repo | Ruff | Lint | Sonar | Tag |",
         "| --- | --- | --- | --- | --- |"
     ]
